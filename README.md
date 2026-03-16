@@ -1,6 +1,6 @@
 # Canvas Course Search
 
-* Author: Matt Zhen
+* Author: Matt Zhen (with assistance from Claude Sonnet 4.6)
 * Class: CS408 Section 4001
 * Semester: Spring 2026
 
