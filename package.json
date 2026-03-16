@@ -1,0 +1,20 @@
+{
+  "name": "canvas-course-search",
+  "version": "1.0.0",
+  "description": "Search Canvas courses, view syllabi, and list enrolled students",
+  "main": "canvas.js",
+  "type": "module",
+  "bin": {
+    "canvas": "./canvas.js"
+  },
+  "scripts": {
+    "start": "node canvas.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.3",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "node-html-parser": "^6.1.13"
+  }
+}
